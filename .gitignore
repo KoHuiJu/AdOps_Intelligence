@@ -1,0 +1,20 @@
+# IDE
+.idea/
+*.iml
+
+# Node (root only)
+node_modules/
+/package.json
+/package-lock.json
+
+# Gradle
+backend/.gradle/
+backend/build/
+
+# Frontend build
+frontend/dist/
+
+# Temp files
+take_screenshots.js
+create_ppt.py
+screenshots/
